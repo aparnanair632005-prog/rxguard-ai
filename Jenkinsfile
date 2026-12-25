@@ -14,6 +14,7 @@ pipeline {
                 sh 'python3 tests/test_inventory_report.py || python tests/test_inventory_report.py'
                 sh 'python3 tests/test_prescription_parser.py || python tests/test_prescription_parser.py'
                 sh 'python3 tests/test_permissions.py || python tests/test_permissions.py'
+                sh 'python3 tests/test_service.py || python tests/test_service.py'
             }
         }
         stage('Run Sample Alert Report') {
