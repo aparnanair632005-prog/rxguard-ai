@@ -1,0 +1,11 @@
+# Ignore Python junk files
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Ignore secret passwords / API keys
+.env
+
+# Ignore database test files
+*.sqlite3
